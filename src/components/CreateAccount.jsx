@@ -1,7 +1,10 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 const CreateAccount = () => {
   const [agency, setAgency] = useState("yes");
+  const navigate=useNavigate();
+
 
   return (
     <div className=" bg-[#F7F8F9] flex justify-center">
@@ -33,7 +36,6 @@ const CreateAccount = () => {
             />
           </div>
 
-          {/* Email */}
           <div className="relative">
             <label className="absolute -top-3 left-3 bg-[#F7F8F9] px-1 text-sm text-[#6C25FF]">
               Email address*
@@ -98,7 +100,7 @@ const CreateAccount = () => {
           </div>
         </div>
 
-        <button className="mt-6 bg-[#6C25FF] text-white font-semibold py-4 rounded-md text-lg">
+        <button onClick={()=>navigate("/account")} className="mt-6 bg-[#6C25FF] text-white font-semibold py-4 rounded-md text-lg">
           Create Account
         </button>
       </div>
