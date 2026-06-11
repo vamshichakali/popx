@@ -15,7 +15,7 @@ const AccountSettings = () => {
             <div className="flex gap-4">
               <div className="relative">
                 <img
-                  src="https://randomuser.me/api/portraits/women/44.jpg"
+                  src="https://www.w3schools.com/howto/img_avatar2.png"
                   alt="profile"
                   className="w-20 h-20 rounded-full object-cover"
                 />
